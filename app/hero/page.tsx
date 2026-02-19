@@ -42,7 +42,7 @@ export default function HeroSection() {
             >
               Hello, Its <br />
               <span className="bg-gradient-to-r from-black via-neutral-700 to-neutral-400  dark:bg-gradient-to-r from-neutral-500 via-neutral-400 to-neutral-300 bg-clip-text text-transparent">
-                Akhtar Abbas
+                Ahsan Khan
               </span>
             </motion.h1>
 
@@ -162,8 +162,8 @@ export default function HeroSection() {
             <div className="relative h-[260px] w-[260px] md:h-[360px] md:w-[360px] rounded-full bg-white p-0 shadow-2xl transition duration-500 hover:scale-105">
               <div className="relative h-full w-full overflow-hidden rounded-full">
                 <Image
-                  src="/img/akhtar9.jpeg"
-                  alt="Akhtar Abbas"
+                  src="/img/ahsan.jpg"
+                  alt="Ahsan Khan"
                   fill
                   priority
                   className="object-cover object-top"
